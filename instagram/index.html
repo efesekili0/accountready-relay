@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-uAUYApBECfKQm6ewHMnPmnimPM1uJaE/2HYEFAUVod0='; style-src 'unsafe-inline'">
+<title>Instagram bağlantısı</title>
+<style>body{font-family:system-ui,sans-serif;max-width:32rem;margin:3rem auto;padding:0 1rem;line-height:1.5}</style>
+</head>
+<body>
+<h1>Instagram bağlantısı</h1>
+<p>Panele yönlendiriliyorsun. Bu sayfa hiçbir veriyi saklamaz veya göndermez.</p>
+<p>Otomatik geçmezse: <a id="devam" href="http://127.0.0.1:3000/api/oauth/instagram/callback">panele dön</a>.</p>
+<noscript>
+<p>Tarayıcıda JavaScript kapalı. Adres çubuğundaki adresin başını (sayfa adresinin <code>?</code> işaretine kadar olan kısmını) <code>http://127.0.0.1:3000/api/oauth/instagram/callback</code> ile değiştirip Enter'a bas; <code>?</code> ve sonrası aynen kalmalı.</p>
+</noscript>
+<script>
+var t = "http://127.0.0.1:3000/api/oauth/instagram/callback" + location.search;
+document.getElementById("devam").href = t;
+location.replace(t);
+</script>
+</body>
+</html>
